@@ -846,7 +846,7 @@ int main() {
 
 ##### Output Soal 1
 
-![Screenshot Output Unguided 1_1](https://github.com/ericstwn/109082500197_Eric-Setiawan_Modul-3/blob/main/109082500197_ERIC%20SETIAWAN_MODUL%203/MODUL%203/Output/soal1.png)
+![Screenshot Output Unguided 1_1](https://github.com/ericstwn/109082500197_Eric-Setiawan_Modul-6/blob/main/109082500197_ERIC%20SETIAWAN_MODUL%206/MODUL%206/Output/soal1.png)
 
 ## penjelasan unguided 1
 Program ini buat ngelola data kendaraan pakai doubly linked list, yaitu data berantai yang tiap elemennya bisa nunjuk ke depan (next) dan ke belakang (prev). Kodenya dipecah jadi tiga file. doublylist.h isinya struct kendaraan (nomor polisi, warna, tahun), struct untuk elemen dan list, serta daftar fungsi. File .cpp fungsinya berisi cara bikin list, nambah data (insertFirst, insertLast), nyari nomor polisi (findElm), nampilin data (printInfo), dan ngehapus data (deleteFirst, deleteLast, deleteAfter). main.cpp minta input data kendaraan 4 kali, dan kalau nomor polisinya sudah ada, datanya ditolak. Data baru dimasukin dari depan, jadi yang terakhir diinput tampil paling atas. Setelah itu program bisa nyari kendaraan dan ngehapus salah satunya sesuai posisinya (depan, belakang, atau tengah), lalu nampilin sisa datanya.
